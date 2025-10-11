@@ -220,10 +220,10 @@ span {
     background-image: url("../images/Hero-image/img-1.jpg");
     background-size: cover;
     background-position: center;
-    min-height: 630px;
+    min-height: 600px;
     margin-left: 10px;
     margin-right: 10px;
-    margin-bottom: 500px;
+    margin-bottom: 620px;
     display: flex;
     justify-content: center;
     align-items: flex-end;
